@@ -1,0 +1,6 @@
+{
+  "name": "Fidelis Pharma",
+  "description": "Trusted medicines for every Ivorian family. Bilingual English and French showcase for Fidelis Pharma, connecting pharmacies, clinics, and hospitals across Abidjan and Côte d’Ivoire with verified, traceable medicines.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
